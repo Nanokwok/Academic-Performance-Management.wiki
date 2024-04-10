@@ -1,1 +1,0 @@
-[weekly plan](https://github.com/Nanokwok/Academic-Performance-Management/wiki/Weekly-Plan)
